@@ -17,15 +17,16 @@
 </header>
 <main class="wrap prose">
 	<h1>Privacy policy</h1>
-	<p class="updated">Last updated 28 October 2026</p>
+	<p class="updated">Last updated 21 December 2026</p>
 
-	<p>Meta Tags Pro (&ldquo;we&rdquo;, &ldquo;us&rdquo;) is an independent software product operated from India. It is a Chrome extension built so that your pages, your audit results and your browsing stay on your computer. This page explains exactly what that means. Questions go to <a href="mailto:abhij89@gmail.com">abhij89@gmail.com</a>.</p>
+	<p>Meta Tags Pro (&ldquo;we&rdquo;, &ldquo;us&rdquo;) is an independent software product operated from India. It is a Chrome extension built so that your pages, your audit results and your browsing stay on your computer, apart from the Pro measurements you start yourself, described below. This page explains exactly what that means. Questions go to <a href="mailto:abhij89@gmail.com">abhij89@gmail.com</a>.</p>
 
 	<h2>The short version</h2>
 	<ul>
 		<li>We run no server that receives your pages, audit results or browsing history.</li>
 		<li>There is no account, no analytics, no advertising and no tracking in the extension or on this website.</li>
-		<li>Pro checks your license key with Gumroad. That is the only data the extension sends to a service we choose.</li>
+		<li>Pro checks your license key with Gumroad. If you choose the free Plus sign-up, the extension sends the email address you type, and only then, to our signup service. If you use Core Web Vitals in Pro and press Measure, the addresses of the pages being measured go to Google PageSpeed Insights. Those are the only things the extension sends to a service.</li>
+		<li>Search Console files you import are read on this computer. The Pro option to render JavaScript opens your site's pages in a background window of your browser.</li>
 	</ul>
 
 	<h2>What the extension can access</h2>
@@ -40,6 +41,12 @@
 			<tr><td>A short history of page scores per site (up to 10 per site)</td><td>This browser only (extension storage)</td><td>The trend line in the page check</td></tr>
 			<tr><td>Display choices such as dark mode and Guided or Advanced</td><td>This browser only</td><td>To remember your settings</td></tr>
 			<tr><td>Your Pro license key and the last result of its check</td><td>This browser only</td><td>So Pro keeps working between visits and offline for a short time</td></tr>
+			<tr><td>A free Plus key, if you sign up for one, and a note that a sign-up was sent (never the email address)</td><td>This browser only</td><td>So Plus keeps working, and the form can say &ldquo;Already sent? Check your inbox.&rdquo;</td></tr>
+			<tr><td>Search Console data you import (Pro): the pages and queries from the files you choose</td><td>This browser only (IndexedDB)</td><td>To show it next to the audit of that site</td></tr>
+			<tr><td>Core Web Vitals measurements (Pro)</td><td>This browser only, with the audit</td><td>To show them, turn slow pages into issues and add them to the report</td></tr>
+			<tr><td>Client report settings: title, logo, footer and notes (Pro)</td><td>This browser only (page storage)</td><td>So your report looks the same next time</td></tr>
+			<tr><td>A PageSpeed Insights API key, if you add one</td><td>This browser only (page storage)</td><td>Sent only to Google with each measurement you start</td></tr>
+			<tr><td>A count of finished audits, whether you closed the review reminder, and the plan last shown</td><td>This browser only</td><td>So the reminder appears once and the popup shows your plan</td></tr>
 		</tbody>
 	</table></div>
 	<p>Uninstalling the extension removes all of it. You can also delete any saved audit inside the extension.</p>
@@ -47,6 +54,11 @@
 	<h2>What the crawl fetches</h2>
 	<p>When you audit a site, your browser requests that site's pages, its robots.txt file and its sitemap, the same requests a visitor or a search engine makes. They go from your browser straight to the site you chose. The results are analysed in your browser and are not copied anywhere else.</p>
 	<p>The one-click page check reads the tab you click it on. To check for a robots.txt and a sitemap it requests those two files from the same site.</p>
+
+	<h2>Pro: Search Console files, JavaScript rendering and Core Web Vitals</h2>
+	<p><strong>Search Console files.</strong> You choose the files you exported from Google Search Console. They are read in this browser and stored with your audits on this computer. Nothing is uploaded and no Google sign-in is used.</p>
+	<p><strong>Rendering JavaScript.</strong> If you tick &ldquo;Render JavaScript&rdquo; before an audit, the extension opens the site's pages one at a time in a minimized background window of your browser and reads them after their scripts run. The pages load as they would in a normal tab, with your cookies and sign-ins for that site, so the site and its analytics may count these as visits from you. Sign-out, delete, cancel and add-to-cart links are not opened. The window closes when the audit ends, or the next time you open the audit page if you closed it during a crawl.</p>
+	<p><strong>Core Web Vitals.</strong> Only when you press Measure on the Core Web Vitals screen, the extension sends the address of each page being measured, and your API key if you added one, to Google's PageSpeed Insights service at www.googleapis.com. Google loads those pages from its own servers and returns the measurements. Nothing else from the audit is sent. Google handles these requests under its own privacy policy. Pages that are not public cannot be measured.</p>
 
 	<h2>Links to other tools</h2>
 	<p>The page check includes links to third-party tools such as validators and domain reports. Nothing is sent until you click one. When you do, the address or domain of the page you are on is part of the link, and the tool's own privacy policy applies from then on.</p>
@@ -56,6 +68,11 @@
 	<p>When you paste a license key into the extension, the extension sends one request to <strong>api.gumroad.com</strong> with the key and our product identifier, to confirm that the key is valid, belongs to this product and has not been refunded, charged back or ended. The extension repeats the check at most once a day while it is in use. Gumroad receives the key and your connection details (such as your IP address) as it does for any request, and Gumroad returns whether the license is active. We do not receive a copy of that request.</p>
 	<p>The extension asks Chrome for access to api.gumroad.com only when you click to activate a license.</p>
 	<p>A license can be activated on up to 3 browsers. The count is kept by Gumroad. Removing the license inside the extension clears it from that browser only. It does not release the activation, so write to us if you need an activation reset.</p>
+
+	<h2>Free Plus sign-up and email</h2>
+	<p>The extension offers a free Plus tier (audits of up to 250 pages). If you want it, you type your email address into the form, tick the box that says you agree to receive your free key and occasional product updates, and press Send. Nothing is sent before that. The form sends your email address, the place you used the form (the audit limit message, the popup or the audit page) and your agreement to our signup service, which runs on Cloudflare. The service passes the address to MailerLite, our email provider, which sends a confirmation email and then your Plus key. We use the address only to send the key and occasional product updates. Every email has an unsubscribe link, and unsubscribing stops all further email.</p>
+	<p>Our signup service keeps a one-way scrambled copy of the address (a hash) and a counter for a day, only to limit how often one address or connection can sign up. It does not keep the address itself. The address is not stored in the extension. The Plus key contains no email address, and the extension checks it on your computer without contacting anyone.</p>
+	<p>To have your address deleted, write to <a href="mailto:abhij89@gmail.com">abhij89@gmail.com</a> and we will remove it from MailerLite. MailerLite and Cloudflare handle data under their own privacy policies.</p>
 
 	<h2>This website</h2>
 	<p>This website is plain pages with no scripts, cookies or analytics. It is hosted on GitHub Pages, which may keep ordinary server logs under GitHub's own privacy statement.</p>
