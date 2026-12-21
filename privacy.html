@@ -25,7 +25,7 @@
 	<ul>
 		<li>We run no server that receives your pages, audit results or browsing history.</li>
 		<li>There is no account, no analytics, no advertising and no tracking in the extension or on this website.</li>
-		<li>Pro checks your license key with Gumroad. If you choose the free Plus sign-up, the extension sends the email address you type, and only then, to our signup service. If you use Core Web Vitals in Pro and press Measure, the addresses of the pages being measured go to Google PageSpeed Insights. Those are the only things the extension sends to a service.</li>
+		<li>Pro checks your license key with Gumroad. If you choose the free Plus sign-up, the extension sends the email address you type, and only then, to our sign-up service. If you use Core Web Vitals in Pro and press Measure, the addresses of the pages being measured go to Google PageSpeed Insights. Those are the only things the extension sends to a service.</li>
 		<li>Search Console files you import are read on this computer. The Pro option to render JavaScript opens your site's pages in a background window of your browser.</li>
 	</ul>
 
@@ -41,7 +41,7 @@
 			<tr><td>A short history of page scores per site (up to 10 per site)</td><td>This browser only (extension storage)</td><td>The trend line in the page check</td></tr>
 			<tr><td>Display choices such as dark mode and Guided or Advanced</td><td>This browser only</td><td>To remember your settings</td></tr>
 			<tr><td>Your Pro license key and the last result of its check</td><td>This browser only</td><td>So Pro keeps working between visits and offline for a short time</td></tr>
-			<tr><td>A free Plus key, if you sign up for one, and a note that a sign-up was sent (never the email address)</td><td>This browser only</td><td>So Plus keeps working, and the form can say &ldquo;Already sent? Check your inbox.&rdquo;</td></tr>
+			<tr><td>A free Plus key, if you sign up for one (never the email address)</td><td>This browser only</td><td>So Plus keeps working</td></tr>
 			<tr><td>Search Console data you import (Pro): the pages and queries from the files you choose</td><td>This browser only (IndexedDB)</td><td>To show it next to the audit of that site</td></tr>
 			<tr><td>Core Web Vitals measurements (Pro)</td><td>This browser only, with the audit</td><td>To show them, turn slow pages into issues and add them to the report</td></tr>
 			<tr><td>Client report settings: title, logo, footer and notes (Pro)</td><td>This browser only (page storage)</td><td>So your report looks the same next time</td></tr>
@@ -70,9 +70,10 @@
 	<p>A license can be activated on up to 3 browsers. The count is kept by Gumroad. Removing the license inside the extension clears it from that browser only. It does not release the activation, so write to us if you need an activation reset.</p>
 
 	<h2>Free Plus sign-up and email</h2>
-	<p>The extension offers a free Plus tier (audits of up to 250 pages). If you want it, you type your email address into the form, tick the box that says you agree to receive your free key and occasional product updates, and press Send. Nothing is sent before that. The form sends your email address, the place you used the form (the audit limit message, the popup or the audit page) and your agreement to our signup service, which runs on Cloudflare. The service passes the address to MailerLite, our email provider, which sends a confirmation email and then your Plus key. We use the address only to send the key and occasional product updates. Every email has an unsubscribe link, and unsubscribing stops all further email.</p>
-	<p>Our signup service keeps a one-way scrambled copy of the address (a hash) and a counter for a day, only to limit how often one address or connection can sign up. It does not keep the address itself. The address is not stored in the extension. The Plus key contains no email address, and the extension checks it on your computer without contacting anyone.</p>
-	<p>To have your address deleted, write to <a href="mailto:abhij89@gmail.com">abhij89@gmail.com</a> and we will remove it from MailerLite. MailerLite and Cloudflare handle data under their own privacy policies.</p>
+	<p>The extension offers a free Plus tier (audits of up to 250 pages). If you want it, you type your email address into the form, tick the box that says you agree to receive occasional product updates about Meta Tags Pro, and press &ldquo;Get my free key&rdquo;. Nothing is sent before that. The form sends your email address, the place you used the form (the audit limit message, the popup or the audit page), the extension version and your agreement to our sign-up service, which runs on Cloudflare. The service sends back your Plus key, and the form shows it right away.</p>
+	<p>Your email address is stored by Meta Tags Pro on Cloudflare, with the date you signed up, the place you used the form, the extension version and the wording you agreed to. We use it only to send occasional product updates about Meta Tags Pro. We never sell it or share it. You can unsubscribe at any time.</p>
+	<p>To limit how often one address or connection can sign up, the service also keeps a one-way scrambled copy (a hash) of the address and of the connection, with a counter, for up to a day. The address is not stored in the extension. The Plus key contains no email address, and the extension checks it on your computer without contacting anyone.</p>
+	<p>To unsubscribe or have your address deleted, write to <a href="mailto:abhij89@gmail.com">abhij89@gmail.com</a> and we will delete it. Cloudflare handles data under its own privacy policy.</p>
 
 	<h2>This website</h2>
 	<p>This website is plain pages with no scripts, cookies or analytics. It is hosted on GitHub Pages, which may keep ordinary server logs under GitHub's own privacy statement.</p>
